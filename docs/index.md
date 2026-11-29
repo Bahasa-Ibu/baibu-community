@@ -8,14 +8,14 @@ An organisation can use it to stand up its own platform, in its own country
 and languages, under its own name. The platform ships in English. Each
 deployment adds its own languages, branding, prompts and topics.
 
-!!! note "Status: early"
-    The application skeleton runs (accounts, consent, deletion requests,
-    white-label settings, on Docker Compose with tests). Feature stages
-    follow. Expect breaking changes until a 1.0 release. See the [roadmap](project/roadmap.md).
+!!! note "Status: pre-1.0"
+    All four feature stages are in place and tested: accounts and consent,
+    submissions, chat and staff review, and the extensions. Expect breaking
+    changes until a 1.0 release. See the [roadmap](project/roadmap.md).
 
 ## What it does
 
-When the planned stages are complete, a deployment will be able to:
+A deployment can:
 
 - let people sign up, manage their profile and give or withdraw consent,
   with every consent change kept in an append-only history;

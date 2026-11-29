@@ -11,13 +11,12 @@ Organisations can use it to stand up their own platform, in their own country
 and languages, under their own name. The repository ships in English only.
 Each deployment adds its own languages, branding, prompts and topics.
 
-**Status: early.** The application skeleton runs: accounts, consent and
-deletion requests on a Docker Compose stack, with tests. Feature stages
-follow. Expect breaking changes until a 1.0 release.
+**Status: pre-1.0.** All four feature stages below are in place and
+tested. Expect breaking changes until a 1.0 release.
 
 ## Features
 
-Planned features are delivered in stages. Each stage is tracked in
+Features were delivered in stages. Each stage is tracked in
 [GitHub Issues](https://github.com/Bahasa-Ibu/baibu-community/issues).
 
 | Stage | Features | Status |
@@ -27,8 +26,9 @@ Planned features are delivered in stages. Each stage is tracked in
 | 2. Chat and review | Assistant chat, staff review queue, notifications, translation workflow | Done |
 | 3. Extensions | Voice input, usage metrics, conversation topic tagging, phone sign-in via a messaging adapter | Done |
 
-What exists today: stage 0, the project documents, the documentation site
-and the contribution process.
+New work is tracked in
+[GitHub Issues](https://github.com/Bahasa-Ibu/baibu-community/issues) and on
+the [roadmap](https://bahasa-ibu.github.io/baibu-community/project/roadmap/).
 
 ### Design principles
 
