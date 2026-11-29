@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/Bahasa-Ibu/baibu-community/discussions
+    about: Use GitHub Discussions for questions and help running a deployment.
   - name: Report a security vulnerability
     url: https://github.com/Bahasa-Ibu/baibu-community/blob/main/SECURITY.md
     about: Do not open a public issue. Email contact@baibu.id as described in SECURITY.md.

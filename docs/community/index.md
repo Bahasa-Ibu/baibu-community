@@ -23,10 +23,8 @@ propose a feature or send a pull request.
 - [Issues](https://github.com/Bahasa-Ibu/baibu-community/issues): bugs, feature requests and all planned work.
 - [Milestones](https://github.com/Bahasa-Ibu/baibu-community/milestones): work grouped by quarter.
 - [Pull requests](https://github.com/Bahasa-Ibu/baibu-community/pulls): changes under review.
+- [Discussions](https://github.com/Bahasa-Ibu/baibu-community/discussions): questions, ideas and help running a deployment.
 
 Issues labelled
 [`good first issue`](https://github.com/Bahasa-Ibu/baibu-community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 are a good place to start.
-
-A public discussion channel is planned for Q3
-([#26](https://github.com/Bahasa-Ibu/baibu-community/issues/26)). Until then, use issues for questions.

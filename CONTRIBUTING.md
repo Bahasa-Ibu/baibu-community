@@ -43,9 +43,9 @@ clone your fork instead.
 
 ### Project layout
 
-- `baibu/`: the Python package. Django apps live here: `users`, `core` and
-  `theme` now; `submissions`, `chat`, `staff`, `notifications`,
-  `localization` and `analytics` as later stages land.
+- `baibu/`: the Python package. Django apps live here: `users`, `core`,
+  `theme`, `submissions`, `chat`, `staff`, `notifications`, `localization`
+  and `metrics`. `baibu/templates/` holds the shared templates.
 - `config/settings/`: Django settings, split into `base`, `local`, `test`
   and `production`.
 - `docs/`: the documentation site source (MkDocs).
